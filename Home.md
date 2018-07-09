@@ -1,56 +1,19 @@
 Welcome to the MC-2018-Python wiki!
 
-# Class 1-1
+Please use this wiki to post your code, projects, questions and solutions.
 
-Basic Python
+## Writing code here
 
-## Project - Golf scores
+This wiki is written in `markdown`. To post-inline code wrap your code in a pair of backdashes: \` For example, `x = True`.
 
-Consider the following functions of n, a positive whole number:
+For longer blocks of code, wrap the code in \`\`\`python and \`\`\`. For example:
 
-* M(n), the largest number that can be formed with n characters,
-* m(n), the smallest number that can be formed with n characters,
-* p(n), the smallest *positive* number that can be formed with n characters.
+```python
+sum = 0
+n = 10
 
-All of these are in `Python`.
-
-### Current records
-
-Here is the best we've done so far
-
-n | Best M(n) | My best M(n) | Code
----|---|---|---
-1|9|9|`9`
-2|||``
-3|||``
-4|||``
-5|||``
-6|||``
-7|||``
-8|||``
-9|||``
-
-n | Best m(n) | My best m(n) | Code
----|---|---|---
-1|||``
-2|||``
-3|||``
-4|||``
-5|||``
-6|||``
-7|||``
-8|||``
-9|||``
-
-n | Best p(n) | My best p(n) | Code
----|---|---|---
-1|||``
-2|||``
-3|||``
-4|||``
-5|||``
-6|||``
-7|||``
-8|||``
-9|||``
-
+for i in range(1,n+1):
+    # Sum of squares
+    sum += i**2
+print("The sum of the first {} squares is {}.".format(n, sum))
+``` 
